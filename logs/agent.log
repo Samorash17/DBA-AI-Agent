@@ -1,0 +1,2 @@
+2026-07-07 17:37:33,003 | INFO     | server=pg-prod-eastus-01 | op=backup | Executing plan: tool=backup parameters={}
+2026-07-07 17:37:33,003 | ERROR    | server=- | op=backup | Tool backup failed: BackupTool._execute() missing 1 required positional argument: 'database'
